@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">atividade4-pt-br</string>
+    <string name="num1">Primeiro numero</string>
+    <string name="num2">Segundo numero</string>
+    <string name="erroV1">Preencha o campo 1</string>
+    <string name="erroV2">Preencha o campo 2</string>
+    <string name="erroMaior">Não é permitido numeros maior que 50</string>
+    <string name="resp">"A soma dos primos entre os valores é: "</string>
+    <string name="vazio">Preencha os campos!</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">activity4-en</string>
+    <string name="num1">First number</string>
+    <string name="num2">Second number</string>
+    <string name="erroV1">Fill in field 1</string>
+    <string name="erroV2">Fill in field 2</string>
+    <string name="erroMaior">Numbers higher than 50 are not allowed.</string>
+    <string name="resp">"The sum of the prime numbers between the values ​​is: "</string>
+    <string name="vazio">Fill in the fields!</string>
+</resources>
